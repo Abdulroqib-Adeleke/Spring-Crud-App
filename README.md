@@ -4,7 +4,7 @@ A Spring Boot-based RESTful CRUD application for managing employees. This projec
 
 ---
 
-## 🚀 Features
+## Features
 
 - Create, Read, Update, Delete (CRUD) Employee records
 - Duplicate email validation
@@ -17,7 +17,7 @@ A Spring Boot-based RESTful CRUD application for managing employees. This projec
 
 ---
 
-## 🏗️ Tech Stack
+## Tech Stack
 
 - Java 21 LTS
 - Spring Boot
@@ -30,7 +30,7 @@ A Spring Boot-based RESTful CRUD application for managing employees. This projec
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 src/main/java/com/SpringCrudApp/crudApp
@@ -47,7 +47,7 @@ src/main/java/com/SpringCrudApp/crudApp
 
 ---
 
-## ⚙️ Setup & Run
+## Setup & Run
 
 ### 1. Clone the Repository
 ```
@@ -72,7 +72,7 @@ http://localhost:8080
 
 ---
 
-## 🗄️ Database
+##  Database
 
 - H2 in-memory database
 - Console available at:
@@ -87,7 +87,7 @@ Default config (from `application.properties`):
 
 ---
 
-## 📌 API Endpoints
+## API Endpoints
 
 ### Employee CRUD
 
@@ -107,7 +107,7 @@ Default config (from `application.properties`):
 
 ---
 
-## 📥 Excel Import
+## Excel Import
 
 **Endpoint:**
 ```
@@ -142,7 +142,7 @@ POST /api/v1/employees/import
 
 ---
 
-## 📤 Export
+## Export
 
 ### Export to Excel
 ```
@@ -156,7 +156,7 @@ GET /api/v1/employees/export/pdf
 
 ---
 
-## ⚠️ Business Rules
+## Business Rules
 
 - Email must be unique
 - Salary must meet minimum constraints
@@ -166,7 +166,7 @@ GET /api/v1/employees/export/pdf
 
 ---
 
-## 📌 Error Handling
+## Error Handling
 
 Custom exceptions:
 
@@ -182,7 +182,7 @@ GlobalExceptionHandler
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 Adeleke Abdulroqib Ayomiposi
 
